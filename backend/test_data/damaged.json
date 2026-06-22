@@ -1,0 +1,11 @@
+{
+  "title": "Broken Xbox Original",
+  "price": 40,
+  "store": "Marketplace",
+  "image_url": "https://example.com/xbox_broken_repair.jpg",
+  "description": "Does not turn on broken console for parts disc drive not working",
+  "reviews": [
+    "Needs repair",
+    "Sold as broken"
+  ]
+}

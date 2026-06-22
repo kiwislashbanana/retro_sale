@@ -1,0 +1,276 @@
+{
+  "appTitle": "Retro Finder",
+  "login": "Login",
+  "register": "Register",
+  "email": "Email",
+  "password": "Password",
+  "confirmPassword": "Confirm Password",
+  "loginButton": "Sign In",
+  "registerButton": "Create Account",
+  "forgotPassword": "Forgot Password?",
+  "noAccount": "Don't have an account?",
+  "alreadyHaveAccount": "Already have an account?",
+  "home": "Home",
+  "cart": "Cart",
+  "favorites": "Favorites",
+  "profile": "Profile",
+  "alerts": "Alerts",
+  "orders": "Orders",
+  "settings": "Settings",
+  "logout": "Logout",
+  "language": "Language",
+  "kazakh": "Kazakh",
+  "russian": "Russian",
+  "english": "English",
+  "search": "Search",
+  "filter": "Filter",
+  "sort": "Sort",
+  "price": "Price",
+  "store": "Store",
+  "description": "Description",
+  "reviews": "Reviews",
+  "addToCart": "Add to Cart",
+  "addToFavorites": "Add to Favorites",
+  "removeFromCart": "Remove from Cart",
+  "removeFromFavorites": "Remove from Favorites",
+  "checkout": "Checkout",
+  "continueShipping": "Continue Shopping",
+  "myOrders": "My Orders",
+  "orderDetails": "Order Details",
+  "trackOrder": "Track Order",
+  "accountSettings": "Account Settings",
+  "changePassword": "Change Password",
+  "deleteAccount": "Delete Account",
+  "about": "About",
+  "contactUs": "Contact Us",
+  "privacyPolicy": "Privacy Policy",
+  "termsOfService": "Terms of Service",
+  "loading": "Loading...",
+  "error": "Error",
+  "success": "Success",
+  "warning": "Warning",
+  "noData": "No data available",
+  "retry": "Retry",
+  "cancel": "Cancel",
+  "save": "Save",
+  "delete": "Delete",
+  "edit": "Edit",
+  "back": "Back",
+  "next": "Next",
+  "previous": "Previous",
+  "submit": "Submit",
+  "close": "Close",
+  "preferences": "Preferences",
+  "welcomeBack": "Welcome back",
+  "loginSubtitle": "Sign in to save offers, watch prices, and keep your finds in one place.",
+  "heroSubtitle": "Compare retro console offers from different marketplaces without opening every listing by hand.",
+  "createAccount": "Create account",
+  "joinTitle": "Create your Retro Finder profile",
+  "joinSubtitle": "Save interesting listings, compare prices, and return to the best options later.",
+  "passwordMismatch": "Passwords do not match",
+  "accountCreated": "Account created",
+  "collectorDashboard": "Your search hub",
+  "homeHeroTitle": "Find the right console at the best price",
+  "bestDiscount": "Good option right now: {title}, {percent}% below the previous price.",
+  "@bestDiscount": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "deals": "deals",
+  "xp": "saved",
+  "streak": "watched",
+  "searchHint": "Enter a console: PSP, PlayStation 2, GameCube...",
+  "all": "All",
+  "recommended": "Recommended",
+  "lowestPrice": "Lowest price",
+  "topRating": "Top rating",
+  "fastDelivery": "Fast delivery",
+  "verified": "Verified",
+  "verifiedOnly": "Verified stores only",
+  "levelTitle": "Saved searches and watched offers",
+  "xpUntilBadge": "We keep useful finds close while you compare prices.",
+  "view": "View",
+  "foundForYou": "Available offers",
+  "activeListings": "{count} active listings",
+  "@activeListings": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noMatchingDeals": "No matching deals",
+  "noMatchingDealsBody": "Try another category, store, or turn off verified-only mode.",
+  "resetFilters": "Reset filters",
+  "priceDrops": "Price watch",
+  "trackFinds": "Purchase history",
+  "liveData": "Catalog is up to date",
+  "demoData": "Showing saved offers: connection is unavailable",
+  "refresh": "Refresh",
+  "wasDiscount": "Was ${price} - {percent}% off",
+  "@wasDiscount": {
+    "placeholders": {
+      "price": {
+        "type": "int"
+      },
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "delivery": "Delivery",
+  "condition": "Condition",
+  "rating": "Rating",
+  "days": "{count} days",
+  "@days": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "addedToCart": "Added to cart",
+  "addedToFavorites": "Added to favorites",
+  "quantity": "Qty {count}",
+  "@quantity": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "total": "Total: ${amount}",
+  "@total": {
+    "placeholders": {
+      "amount": {
+        "type": "int"
+      }
+    }
+  },
+  "yourCartEmpty": "Your cart is empty",
+  "emptyCartBody": "Add a retro find and it will appear here before checkout.",
+  "browseFinds": "Browse finds",
+  "remove": "Remove",
+  "orderPlaced": "Order placed successfully",
+  "savedFinds": "Saved finds",
+  "favoritesBody": "Keep the best listings close while you compare prices.",
+  "noFavorites": "No favorites yet.",
+  "removedFromFavorites": "Removed from favorites",
+  "recentActivity": "Recent activity",
+  "ordersBody": "Track purchases and delivery steps.",
+  "noOrders": "No orders yet. Add items to your cart and check out.",
+  "orderNumber": "Order #{id}",
+  "@orderNumber": {
+    "placeholders": {
+      "id": {
+        "type": "int"
+      }
+    }
+  },
+  "itemsCount": "{count} items",
+  "@itemsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "confirmed": "Confirmed",
+  "watchPrices": "Watch prices",
+  "alertsBody": "Set a target price and get notified when a deal is ready.",
+  "createAlert": "Create alert",
+  "targetBelow": "Alert below ${price}",
+  "@targetBelow": {
+    "placeholders": {
+      "price": {
+        "type": "int"
+      }
+    }
+  },
+  "targetPrice": "Target price",
+  "selectProduct": "Select product",
+  "noAlerts": "No price alerts created yet.",
+  "dealReady": "Deal reached your target",
+  "alertSaved": "Alert saved",
+  "retroCollector": "Retro console buyer",
+  "signedIn": "Signed in as {email}",
+  "@signedIn": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "savedListings": "Saved listings and watchlist",
+  "alertsSubtitle": "Price drops and store updates",
+  "ordersSubtitle": "Purchases and delivery tracking",
+  "settingsSubtitle": "Language, price watch, and listing preferences",
+  "priceDropAlerts": "Price drop alerts",
+  "priceDropAlertsBody": "Notify me when watched items get cheaper",
+  "verifiedFirst": "Verified stores first",
+  "verifiedFirstBody": "Prioritize trusted sellers in recommendations",
+  "collectorXp": "Show search summary",
+  "collectorXpBody": "Show saved searches and watched offers on the home screen",
+  "categoryConsoles": "Consoles",
+  "categoryHandhelds": "Handhelds",
+  "categoryAccessories": "Accessories",
+  "categoryMiniSystems": "Mini systems",
+  "conditionRefurbished": "Refurbished",
+  "conditionUsed": "Used",
+  "conditionCollector": "Collector",
+  "conditionNew": "New",
+  "tagBestDeal": "Best deal",
+  "tagHdmiReady": "HDMI-ready",
+  "tagPopular": "Popular",
+  "tagRareColor": "Rare color",
+  "tagBatteryChecked": "Battery checked",
+  "tagCollectorPick": "Collector pick",
+  "tagLowStock": "Low stock",
+  "tagNewShell": "New shell",
+  "tagBacklit": "Backlit",
+  "tagTested": "Tested",
+  "tagFastShip": "Fast ship",
+  "tagBoxIncluded": "Box included",
+  "tagGiftReady": "Gift-ready",
+  "tagWorkingConsole": "Looks complete",
+  "tagShellOnly": "Parts only",
+  "tagDamaged": "Condition warning",
+  "tagSuspicious": "Check details",
+  "tagRiskLow": "Looks reliable",
+  "tagRiskMedium": "Check before buying",
+  "tagRiskHigh": "High purchase risk",
+  "tagControllerIncluded": "Controller included",
+  "compareButton": "Compare offers",
+  "cheapestOffer": "Best price found",
+  "allMarketplaceOffers": "All marketplace offers",
+  "offersFoundFor": "{count} offers for {query}",
+  "@offersFoundFor": {
+    "placeholders": {
+      "query": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noMarketplaceOffers": "No marketplace offers yet",
+  "noMarketplaceOffersBody": "Try another console name, for example PSP, PlayStation 2, or GameCube.",
+  "cheapest": "Best price",
+  "marketplace": "marketplace",
+  "analyzedByMl": "Listing checked",
+  "mlConfidence": "check score {percent}%",
+  "@mlConfidence": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  }
+}

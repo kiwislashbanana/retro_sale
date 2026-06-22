@@ -1,0 +1,563 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Retro Finder Admin</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #211a32;
+      --muted: #6f6680;
+      --primary: #7c3aed;
+      --accent: #f59e0b;
+      --ok: #15803d;
+      --danger: #b91c1c;
+      --line: #e7ddfb;
+      --surface: #f8f5ff;
+      --card: #fff;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: var(--surface);
+      color: var(--ink);
+    }
+
+    main {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 28px 18px 48px;
+    }
+
+    header {
+      display: flex;
+      gap: 16px;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 18px;
+    }
+
+    h1, h2, h3, p { margin-top: 0; }
+    h1 { margin-bottom: 8px; font-size: 30px; }
+    h2 { margin-bottom: 14px; font-size: 22px; }
+    p { color: var(--muted); line-height: 1.45; }
+
+    .status {
+      min-width: 180px;
+      padding: 9px 12px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--card);
+      color: var(--muted);
+      font-weight: 800;
+      text-align: center;
+    }
+
+    .panel {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 18px;
+      margin-bottom: 18px;
+    }
+
+    form {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    label {
+      display: grid;
+      gap: 6px;
+      font-size: 13px;
+      font-weight: 800;
+      color: var(--muted);
+    }
+
+    input, select, textarea {
+      width: 100%;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 11px 12px;
+      font: inherit;
+      color: var(--ink);
+      background: #fff;
+    }
+
+    textarea { min-height: 92px; resize: vertical; }
+    .wide { grid-column: 1 / -1; }
+
+    .preview {
+      width: 100%;
+      max-height: 260px;
+      object-fit: contain;
+      border: 1px dashed var(--line);
+      border-radius: 8px;
+      background: #fafafa;
+      display: none;
+      padding: 8px;
+    }
+
+    button {
+      border: 0;
+      border-radius: 8px;
+      background: var(--primary);
+      color: #fff;
+      font-weight: 900;
+      padding: 12px 14px;
+      cursor: pointer;
+    }
+
+    button.secondary { background: var(--ink); }
+    button:disabled { opacity: .6; cursor: wait; }
+
+    .toolbar {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 14px;
+    }
+
+    .toolbar input { max-width: 360px; }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 12px;
+    }
+
+    .product {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: #fff;
+      overflow: hidden;
+    }
+
+    .product img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+      display: block;
+      background: #ede7f6;
+    }
+
+    .product-body { padding: 12px; }
+    .product h3 { margin-bottom: 6px; font-size: 16px; }
+    .meta { color: var(--muted); font-size: 13px; font-weight: 700; }
+
+    .price-row {
+      display: flex;
+      gap: 8px;
+      align-items: baseline;
+      margin: 10px 0;
+    }
+
+    .price {
+      color: var(--primary);
+      font-size: 22px;
+      font-weight: 900;
+    }
+
+    .old-price {
+      color: var(--muted);
+      text-decoration: line-through;
+      font-weight: 700;
+    }
+
+    .chips {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin: 8px 0 12px;
+    }
+
+    .chip {
+      border-radius: 999px;
+      background: #eff6ff;
+      color: #2563eb;
+      padding: 4px 8px;
+      font-size: 12px;
+      font-weight: 800;
+    }
+
+    .price-update {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .result {
+      display: none;
+      margin-bottom: 18px;
+      white-space: pre-wrap;
+      line-height: 1.45;
+    }
+
+    .empty {
+      padding: 18px;
+      border: 1px dashed var(--line);
+      border-radius: 8px;
+      color: var(--muted);
+      font-weight: 800;
+      text-align: center;
+    }
+
+    @media (max-width: 720px) {
+      header { flex-direction: column; }
+      form { grid-template-columns: 1fr; }
+      .toolbar { align-items: stretch; flex-direction: column; }
+      .toolbar input { max-width: none; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div>
+        <h1>Retro Finder Admin</h1>
+        <p>Добавляйте товары, смотрите весь каталог и быстро меняйте цену. Для проверки уведомлений: создайте отслеживание на телефоне, затем снизьте цену товара здесь и обновите экран уведомлений.</p>
+      </div>
+      <div class="status" id="apiStatus">Проверяем сервер...</div>
+    </header>
+
+    <section class="panel">
+      <h2>Добавить товар с проверкой объявления</h2>
+      <form id="productForm">
+        <label>
+          Название товара
+          <input name="title" required value="Nintendo 64 Console">
+        </label>
+        <label>
+          Маркетплейс или магазин
+          <input name="store" required value="Admin Market">
+        </label>
+        <label>
+          Текущая цена, $
+          <input name="price" type="number" min="1" required value="140">
+        </label>
+        <label>
+          Цена до скидки, $
+          <input name="oldPrice" type="number" min="1" required value="180">
+        </label>
+        <label>
+          Категория
+          <select name="category">
+            <option value="Consoles">Consoles</option>
+            <option value="Handhelds">Handhelds</option>
+            <option value="Accessories">Accessories</option>
+            <option value="Mini systems">Mini systems</option>
+          </select>
+        </label>
+        <label>
+          Состояние
+          <select name="condition">
+            <option value="Refurbished">Refurbished</option>
+            <option value="Used">Used</option>
+            <option value="Collector">Collector</option>
+            <option value="New">New</option>
+          </select>
+        </label>
+        <label>
+          Рейтинг
+          <input name="rating" type="number" min="0" max="5" step="0.1" value="4.7">
+        </label>
+        <label>
+          Доставка, дней
+          <input name="deliveryDays" type="number" min="1" value="6">
+        </label>
+        <label class="wide">
+          Теги через запятую
+          <input name="tags" value="Admin pick, Tested">
+        </label>
+        <label class="wide">
+          Описание состояния
+          <textarea name="description">Console is tested, working, includes power cable and one controller.</textarea>
+        </label>
+        <label class="wide">
+          Отзывы или заметки, каждый с новой строки
+          <textarea name="reviews">Works perfectly
+Good condition
+Fast delivery</textarea>
+        </label>
+        <label class="wide">
+          Фотография товара
+          <input name="image" type="file" accept="image/*" required id="imageInput">
+        </label>
+        <img class="preview wide" id="preview" alt="Предпросмотр">
+        <button class="wide" id="submitButton" type="submit">Проверить и добавить в каталог</button>
+      </form>
+    </section>
+
+    <section class="panel result" id="result"></section>
+
+    <section class="panel">
+      <h2>Импорт из eBay</h2>
+      <p>Введите запрос, и найденные предложения попадут в общий каталог. В тестовом режиме eBay может вернуть пустой список.</p>
+      <form id="ebayForm">
+        <label>
+          Что искать
+          <input name="query" required value="PlayStation 2">
+        </label>
+        <label>
+          Сколько товаров импортировать
+          <input name="limit" type="number" min="1" max="50" value="10">
+        </label>
+        <label>
+          Сортировка
+          <select name="sort">
+            <option value="best_match">Лучшее совпадение</option>
+            <option value="price">Сначала дешевле</option>
+            <option value="newly_listed">Сначала новые</option>
+            <option value="ending_soon">Скоро завершатся</option>
+          </select>
+        </label>
+        <label>
+          Минимальная цена
+          <input name="min_price" type="number" min="1" placeholder="Не важно">
+        </label>
+        <label>
+          Максимальная цена
+          <input name="max_price" type="number" min="1" placeholder="Не важно">
+        </label>
+        <label>
+          Состояние
+          <select name="condition">
+            <option value="">Любое</option>
+            <option value="USED">Б/у</option>
+            <option value="SELLER_REFURBISHED">Восстановлен продавцом</option>
+            <option value="CERTIFIED_REFURBISHED">Сертифицированно восстановлен</option>
+            <option value="NEW">Новый</option>
+          </select>
+        </label>
+        <button class="wide" id="ebayButton" type="submit">Импортировать предложения</button>
+      </form>
+    </section>
+
+    <section class="panel">
+      <div class="toolbar">
+        <div>
+          <h2>Все товары</h2>
+          <p>Снизьте цену ниже целевой цены alert, затем обновите экран “Отслеживание” на телефоне.</p>
+        </div>
+        <input id="searchInput" placeholder="Фильтр: PSP, eBay, PlayStation...">
+        <button class="secondary" id="refreshButton" type="button">Обновить</button>
+      </div>
+      <div class="products" id="products"></div>
+    </section>
+  </main>
+
+  <script>
+    const API_BASE = 'http://localhost:8000';
+    const statusNode = document.getElementById('apiStatus');
+    const form = document.getElementById('productForm');
+    const result = document.getElementById('result');
+    const submitButton = document.getElementById('submitButton');
+    const preview = document.getElementById('preview');
+    const imageInput = document.getElementById('imageInput');
+    const ebayForm = document.getElementById('ebayForm');
+    const ebayButton = document.getElementById('ebayButton');
+    const productsNode = document.getElementById('products');
+    const refreshButton = document.getElementById('refreshButton');
+    const searchInput = document.getElementById('searchInput');
+    let products = [];
+
+    async function requestJson(url, options = {}) {
+      const response = await fetch(url, options);
+      const data = await response.json().catch(() => ({}));
+      if (!response.ok) {
+        throw new Error(data.detail || 'Сервер вернул ошибку');
+      }
+      return data;
+    }
+
+    async function checkApi() {
+      try {
+        const response = await fetch(`${API_BASE}/health`);
+        if (!response.ok) throw new Error('API недоступен');
+        statusNode.textContent = 'Сервер готов';
+        statusNode.style.color = 'var(--ok)';
+      } catch (error) {
+        statusNode.textContent = 'Сервер не отвечает';
+        statusNode.style.color = 'var(--danger)';
+      }
+    }
+
+    function showResult(lines) {
+      result.style.display = 'block';
+      result.textContent = Array.isArray(lines) ? lines.join('\n') : lines;
+    }
+
+    function productMatches(product, query) {
+      const text = [
+        product.title,
+        product.store,
+        product.category,
+        product.condition,
+        ...(product.tags || []),
+      ].join(' ').toLowerCase();
+      return text.includes(query.trim().toLowerCase());
+    }
+
+    function renderProducts() {
+      const query = searchInput.value;
+      const visible = query ? products.filter((product) => productMatches(product, query)) : products;
+      productsNode.innerHTML = '';
+
+      if (!visible.length) {
+        productsNode.innerHTML = '<div class="empty">Товары не найдены</div>';
+        return;
+      }
+
+      for (const product of visible) {
+        const card = document.createElement('article');
+        card.className = 'product';
+        const tags = (product.tags || []).slice(0, 4).map((tag) => `<span class="chip">${tag}</span>`).join('');
+        card.innerHTML = `
+          <img src="${product.image}" alt="">
+          <div class="product-body">
+            <h3>${product.title}</h3>
+            <div class="meta">ID ${product.id} · ${product.store} · ${product.condition}</div>
+            <div class="price-row">
+              <div class="price">$${product.price}</div>
+              <div class="old-price">$${product.oldPrice}</div>
+            </div>
+            <div class="chips">${tags}</div>
+            <div class="price-update">
+              <input type="number" min="1" value="${product.price}" aria-label="Новая цена">
+              <button type="button">Сохранить цену</button>
+            </div>
+          </div>
+        `;
+        const input = card.querySelector('input');
+        const button = card.querySelector('button');
+        button.addEventListener('click', () => updatePrice(product.id, Number(input.value)));
+        productsNode.append(card);
+      }
+    }
+
+    async function loadProducts() {
+      refreshButton.disabled = true;
+      try {
+        products = await requestJson(`${API_BASE}/products`);
+        renderProducts();
+      } catch (error) {
+        productsNode.innerHTML = `<div class="empty">Не получилось загрузить товары: ${error.message}</div>`;
+      } finally {
+        refreshButton.disabled = false;
+      }
+    }
+
+    async function updatePrice(productId, price) {
+      if (!price || price < 1) {
+        showResult('Цена должна быть больше 0');
+        return;
+      }
+
+      try {
+        const product = await requestJson(`${API_BASE}/products/${productId}`, {
+          method: 'PATCH',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ price }),
+        });
+        const alertRefresh = await requestJson(`${API_BASE}/system/alerts/refresh?max_queries=10`, {
+          method: 'POST',
+        });
+        showResult([
+          `Цена обновлена: ${product.title}`,
+          `Новая цена: $${product.price}`,
+          `Проверено отслеживаний: ${alertRefresh.alerts_checked}`,
+          `Сработало: ${alertRefresh.triggered_alerts}`,
+        ]);
+        await loadProducts();
+      } catch (error) {
+        showResult(`Не получилось обновить цену: ${error.message}`);
+      }
+    }
+
+    imageInput.addEventListener('change', () => {
+      const file = imageInput.files[0];
+      if (!file) {
+        preview.style.display = 'none';
+        return;
+      }
+      preview.src = URL.createObjectURL(file);
+      preview.style.display = 'block';
+    });
+
+    form.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      submitButton.disabled = true;
+      showResult('Отправляем товар на проверку...');
+
+      try {
+        const body = new FormData(form);
+        body.set('verified', 'true');
+        const data = await requestJson(`${API_BASE}/admin/products/analyze`, {
+          method: 'POST',
+          body,
+        });
+        showResult([
+          'Готово. Товар добавлен в каталог.',
+          `ID: ${data.product.id}`,
+          `Оценка объявления: ${data.analysis.status}`,
+          `Риск покупки: ${data.analysis.risk_level}`,
+          '',
+          data.analysis.final_comment,
+        ]);
+        form.reset();
+        preview.style.display = 'none';
+        await loadProducts();
+      } catch (error) {
+        showResult(`Не получилось добавить товар: ${error.message}`);
+      } finally {
+        submitButton.disabled = false;
+      }
+    });
+
+    ebayForm.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      ebayButton.disabled = true;
+        showResult('Ищем предложения на eBay...');
+
+      try {
+        const body = Object.fromEntries(new FormData(ebayForm).entries());
+        body.limit = Number(body.limit || 10);
+        body.min_price = body.min_price ? Number(body.min_price) : null;
+        body.max_price = body.max_price ? Number(body.max_price) : null;
+        body.conditions = body.condition ? [body.condition] : [];
+        body.buying_options = ['FIXED_PRICE'];
+        delete body.condition;
+        const data = await requestJson(`${API_BASE}/marketplaces/ebay/import`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(body),
+        });
+        showResult([
+          `Импорт eBay готов: ${data.count} товаров`,
+          data.count === 0
+            ? 'В тестовом режиме eBay часто возвращает пустую выдачу. Для реальных товаров нужны рабочие ключи.'
+            : 'Товары добавлены в каталог и появятся в мобильном приложении.',
+        ]);
+        await loadProducts();
+      } catch (error) {
+        showResult(`Не получилось импортировать eBay: ${error.message}`);
+      } finally {
+        ebayButton.disabled = false;
+      }
+    });
+
+    refreshButton.addEventListener('click', loadProducts);
+    searchInput.addEventListener('input', renderProducts);
+
+    checkApi();
+    loadProducts();
+  </script>
+</body>
+</html>

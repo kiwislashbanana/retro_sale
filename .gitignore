@@ -1,0 +1,20 @@
+# Python runtime artifacts
+__pycache__/
+*.py[cod]
+
+# Local data and environment files
+.env
+backend/firebase-service-account*.json*
+
+# Runtime files
+backend/uploads/
+backend/*.log
+backend/uvicorn.*.log
+
+# Build outputs
+mobile_app/build/
+admin_app/node_modules/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db

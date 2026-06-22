@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+pydantic
+psycopg2-binary
+pymongo
+bcrypt
+passlib[bcrypt]
+pandas
+scikit-learn
+numpy
+Pillow
+joblib
+deep-translator
+python-multipart
+firebase-admin

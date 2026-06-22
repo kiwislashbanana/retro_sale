@@ -1,0 +1,276 @@
+{
+  "appTitle": "Ретро Іздеу",
+  "login": "Кіру",
+  "register": "Тіркелу",
+  "email": "Электрондық пошта",
+  "password": "Құпия сөз",
+  "confirmPassword": "Құпия сөзді растау",
+  "loginButton": "Кіру",
+  "registerButton": "Аккаунт құру",
+  "forgotPassword": "Құпия сөзді ұмыттыңыз ба?",
+  "noAccount": "Аккаунтыңыз жоқ па?",
+  "alreadyHaveAccount": "Аккаунтыңыз бар ма?",
+  "home": "Басты бет",
+  "cart": "Себет",
+  "favorites": "Таңдаулылар",
+  "profile": "Профиль",
+  "alerts": "Ескертулер",
+  "orders": "Тапсырыстар",
+  "settings": "Параметрлер",
+  "logout": "Шығу",
+  "language": "Тіл",
+  "kazakh": "Қазақша",
+  "russian": "Орысша",
+  "english": "Ағылшынша",
+  "search": "Іздеу",
+  "filter": "Сүзгі",
+  "sort": "Сұрыптау",
+  "price": "Баға",
+  "store": "Дүкен",
+  "description": "Сипаттама",
+  "reviews": "Пікірлер",
+  "addToCart": "Себетке қосу",
+  "addToFavorites": "Таңдаулыларға қосу",
+  "removeFromCart": "Себеттен шығару",
+  "removeFromFavorites": "Таңдаулылардан шығару",
+  "checkout": "Тапсырыс беру",
+  "continueShipping": "Сатып алуды жалғастыру",
+  "myOrders": "Менің тапсырыстарым",
+  "orderDetails": "Тапсырыс ақпараты",
+  "trackOrder": "Тапсырысты бақылау",
+  "accountSettings": "Аккаунт параметрлері",
+  "changePassword": "Құпия сөзді өзгерту",
+  "deleteAccount": "Аккаунтты жою",
+  "about": "Туралы",
+  "contactUs": "Бізге хабарласыңыз",
+  "privacyPolicy": "Құпиялық саясаты",
+  "termsOfService": "Пайдалану шарттары",
+  "loading": "Жүктеліп жатыр...",
+  "error": "Қате",
+  "success": "Сәтті",
+  "warning": "Ескерту",
+  "noData": "Деректер жоқ",
+  "retry": "Қайта көру",
+  "cancel": "Бас тарту",
+  "save": "Сақтау",
+  "delete": "Жою",
+  "edit": "Өңдеу",
+  "back": "Артқа",
+  "next": "Келесі",
+  "previous": "Алдыңғы",
+  "submit": "Жіберу",
+  "close": "Жабу",
+  "preferences": "Параметрлер",
+  "welcomeBack": "Қош келдіңіз",
+  "loginSubtitle": "Тауарларды іздеуді жалғастыру үшін кіріңіз.",
+  "heroSubtitle": "Классикалық консольдер мен тиімді ұсыныстарды бір жерден табыңыз.",
+  "createAccount": "Аккаунт құру",
+  "joinTitle": "Retro Finder-ге қосылыңыз",
+  "joinSubtitle": "Таңдаулыларды сақтап, себетті жинап, табыстарды бақылаңыз.",
+  "passwordMismatch": "Құпия сөздер сәйкес емес",
+  "accountCreated": "Аккаунт құрылды",
+  "collectorDashboard": "Коллекционер тақтасы",
+  "homeHeroTitle": "Ретро ұсынысты басқа біреу алғанға дейін табыңыз",
+  "bestDiscount": "Қазіргі ең жақсы жеңілдік: {title}, {percent}% жеңілдік.",
+  "@bestDiscount": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "deals": "тауар",
+  "xp": "XP",
+  "streak": "серия",
+  "searchHint": "Консоль, дүкен, тег іздеу",
+  "all": "Барлығы",
+  "recommended": "Ұсынылған",
+  "lowestPrice": "Арзан бағадан",
+  "topRating": "Жоғары рейтинг",
+  "fastDelivery": "Жылдам жеткізу",
+  "verified": "Тексерілген",
+  "verifiedOnly": "Тек тексерілген дүкендер",
+  "levelTitle": "4-деңгей: жеңілдік іздеуші",
+  "xpUntilBadge": "Келесі белгіге дейін 80 XP",
+  "view": "Ашу",
+  "foundForYou": "Сізге таңдалған",
+  "activeListings": "Ұсыныстар: {count}",
+  "@activeListings": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noMatchingDeals": "Ештеңе табылмады",
+  "noMatchingDealsBody": "Басқа санатты, дүкенді таңдаңыз немесе тексеру сүзгісін өшіріңіз.",
+  "resetFilters": "Сүзгілерді тазалау",
+  "priceDrops": "Баға төмендеуі",
+  "trackFinds": "Бақылау",
+  "liveData": "Каталог жаңартылды",
+  "demoData": "Сақталған ұсыныстар көрсетілді: байланыс жоқ",
+  "refresh": "Жаңарту",
+  "wasDiscount": "Бұрын ${price} - {percent}% жеңілдік",
+  "@wasDiscount": {
+    "placeholders": {
+      "price": {
+        "type": "int"
+      },
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "delivery": "Жеткізу",
+  "condition": "Күйі",
+  "rating": "Рейтинг",
+  "days": "{count} күн",
+  "@days": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "addedToCart": "Себетке қосылды",
+  "addedToFavorites": "Таңдаулыларға қосылды",
+  "quantity": "Саны: {count}",
+  "@quantity": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "total": "Барлығы: ${amount}",
+  "@total": {
+    "placeholders": {
+      "amount": {
+        "type": "int"
+      }
+    }
+  },
+  "yourCartEmpty": "Себет бос",
+  "emptyCartBody": "Тауарды қосыңыз, ол тапсырыс берер алдында осында көрінеді.",
+  "browseFinds": "Тауарларды көру",
+  "remove": "Жою",
+  "orderPlaced": "Тапсырыс сәтті рәсімделді",
+  "savedFinds": "Сақталған тауарлар",
+  "favoritesBody": "Бағаларды салыстыру кезінде үздік нұсқаларды сақтаңыз.",
+  "noFavorites": "Таңдаулылар әзірше бос.",
+  "removedFromFavorites": "Таңдаулылардан жойылды",
+  "recentActivity": "Соңғы тапсырыстар",
+  "ordersBody": "Сатып алулар мен жеткізу кезеңдерін бақылаңыз.",
+  "noOrders": "Тапсырыс жоқ. Тауарларды себетке қосып, тапсырыс беріңіз.",
+  "orderNumber": "Тапсырыс №{id}",
+  "@orderNumber": {
+    "placeholders": {
+      "id": {
+        "type": "int"
+      }
+    }
+  },
+  "itemsCount": "Тауар саны: {count}",
+  "@itemsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "confirmed": "Расталған",
+  "watchPrices": "Бағаны бақылау",
+  "alertsBody": "Мақсатты бағаны белгілеп, тиімді ұсыныс туралы хабарлама алыңыз.",
+  "createAlert": "Хабарлама құру",
+  "targetBelow": "${price} төмен болғанда хабарлау",
+  "@targetBelow": {
+    "placeholders": {
+      "price": {
+        "type": "int"
+      }
+    }
+  },
+  "targetPrice": "Мақсатты баға",
+  "selectProduct": "Тауарды таңдаңыз",
+  "noAlerts": "Баға туралы хабарламалар әлі құрылмаған.",
+  "dealReady": "Баға мақсатыңызға жетті",
+  "alertSaved": "Хабарлама сақталды",
+  "retroCollector": "Ретро-коллекционер",
+  "signedIn": "Кірген пайдаланушы: {email}",
+  "@signedIn": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "savedListings": "Сақталған хабарландырулар және бақылау тізімі",
+  "alertsSubtitle": "Баға өзгерістері және дүкен жаңалықтары",
+  "ordersSubtitle": "Сатып алулар және жеткізуді бақылау",
+  "settingsSubtitle": "Аккаунт және қолданба параметрлері",
+  "priceDropAlerts": "Баға төмендегені туралы хабарлау",
+  "priceDropAlertsBody": "Сақталған тауар арзандағанда хабарлау",
+  "verifiedFirst": "Тексерілген дүкендер бірінші",
+  "verifiedFirstBody": "Сенімді сатушыларға басымдық беру",
+  "collectorXp": "Коллекционер тәжірибесі",
+  "collectorXpBody": "Серияларды, белгілерді және прогресті көрсету",
+  "categoryConsoles": "Консольдер",
+  "categoryHandhelds": "Портативті",
+  "categoryAccessories": "Аксессуарлар",
+  "categoryMiniSystems": "Мини-жүйелер",
+  "conditionRefurbished": "Қалпына келтірілген",
+  "conditionUsed": "Қолданылған",
+  "conditionCollector": "Коллекциялық",
+  "conditionNew": "Жаңа",
+  "tagBestDeal": "Үздік баға",
+  "tagHdmiReady": "HDMI дайын",
+  "tagPopular": "Танымал",
+  "tagRareColor": "Сирек түс",
+  "tagBatteryChecked": "Батарея тексерілген",
+  "tagCollectorPick": "Коллекционер таңдауы",
+  "tagLowStock": "Аз қалды",
+  "tagNewShell": "Жаңа корпус",
+  "tagBacklit": "Жарықтандыру",
+  "tagTested": "Тексерілген",
+  "tagFastShip": "Жылдам жеткізу",
+  "tagBoxIncluded": "Қорабы бар",
+  "tagGiftReady": "Сыйлыққа дайын",
+  "tagWorkingConsole": "Жұмыс істейтін консоль",
+  "tagShellOnly": "Тек корпус",
+  "tagDamaged": "Зақымдалған",
+  "tagSuspicious": "Күмәнді",
+  "tagRiskLow": "Сенімді көрінеді",
+  "tagRiskMedium": "Сатып аларда тексеріңіз",
+  "tagRiskHigh": "Жоғары тәуекел",
+  "tagControllerIncluded": "Геймпад жинақта",
+  "compareButton": "Ұсыныстарды салыстыру",
+  "cheapestOffer": "Ең жақсы баға",
+  "allMarketplaceOffers": "Маркетплейстердегі барлық нұсқа",
+  "offersFoundFor": "{query} бойынша {count} ұсыныс",
+  "@offersFoundFor": {
+    "placeholders": {
+      "query": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noMarketplaceOffers": "Әзірге сәйкес ұсыныс табылмады",
+  "noMarketplaceOffersBody": "Басқа консоль атауын жазып көріңіз: PSP, PlayStation 2 немесе GameCube.",
+  "cheapest": "Ең жақсы баға",
+  "marketplace": "маркетплейс",
+  "analyzedByMl": "Хабарландыру тексерілді",
+  "mlConfidence": "баға {percent}%",
+  "@mlConfidence": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  }
+}

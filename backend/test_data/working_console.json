@@ -1,0 +1,12 @@
+{
+  "title": "PlayStation 2 Slim",
+  "price": 120,
+  "store": "eBay",
+  "image_url": "https://example.com/ps2.jpg",
+  "description": "Used console tested and working includes power cable",
+  "reviews": [
+    "Works fine",
+    "Good condition",
+    "Arrived with all cables"
+  ]
+}

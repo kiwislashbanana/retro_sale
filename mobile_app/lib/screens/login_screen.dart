@@ -1,6 +1,9 @@
 import 'package:flutter/material.dart';
 import '../app_theme.dart';
+import '../services/alert_watcher_service.dart';
 import '../services/auth_service.dart';
+import '../services/push_token_service.dart';
+import '../generated/l10n.dart';
 
 class LoginScreen extends StatefulWidget {
   const LoginScreen({super.key});
@@ -32,6 +35,9 @@ class _LoginScreenState extends State<LoginScreen> {
     });
 
     if (error == null) {
+      await PushTokenService.registerDevice();
+      if (!mounted) return;
+      AlertWatcherService.start();
       Navigator.of(context).pushNamedAndRemoveUntil('/home', (route) => false);
     } else {
       ScaffoldMessenger.of(
@@ -49,6 +55,7 @@ class _LoginScreenState extends State<LoginScreen> {
 
   @override
   Widget build(BuildContext context) {
+    final s = S.of(context)!;
     return Scaffold(
       body: SafeArea(
         child: SingleChildScrollView(
@@ -64,29 +71,33 @@ class _LoginScreenState extends State<LoginScreen> {
                   borderRadius: BorderRadius.circular(30),
                   boxShadow: [
                     BoxShadow(
-                      color: AppTheme.primary.withOpacity(0.24),
+                      color: AppTheme.primary.withValues(alpha: 0.24),
                       blurRadius: 30,
                       offset: const Offset(0, 18),
                     ),
                   ],
                 ),
-                child: const Column(
+                child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    Icon(Icons.auto_awesome, color: Colors.white, size: 34),
-                    SizedBox(height: 46),
+                    const Icon(
+                      Icons.saved_search,
+                      color: Colors.white,
+                      size: 34,
+                    ),
+                    const SizedBox(height: 46),
                     Text(
-                      'Retro Finder',
-                      style: TextStyle(
+                      s.appTitle,
+                      style: const TextStyle(
                         color: Colors.white,
                         fontSize: 34,
                         fontWeight: FontWeight.w900,
                       ),
                     ),
-                    SizedBox(height: 8),
+                    const SizedBox(height: 8),
                     Text(
-                      'Find classic consoles and vintage tech deals in one place.',
-                      style: TextStyle(
+                      s.heroSubtitle,
+                      style: const TextStyle(
                         color: Colors.white,
                         fontSize: 16,
                         height: 1.4,
@@ -96,27 +107,27 @@ class _LoginScreenState extends State<LoginScreen> {
                 ),
               ),
               const SizedBox(height: 34),
-              const Text(
-                'Welcome back',
-                style: TextStyle(
+              Text(
+                s.welcomeBack,
+                style: const TextStyle(
                   color: AppTheme.ink,
                   fontSize: 26,
                   fontWeight: FontWeight.w900,
                 ),
               ),
               const SizedBox(height: 8),
-              const Text(
-                'Log in to continue to your marketplace.',
-                style: TextStyle(color: AppTheme.muted, fontSize: 15),
+              Text(
+                s.loginSubtitle,
+                style: const TextStyle(color: AppTheme.muted, fontSize: 15),
               ),
               const SizedBox(height: 24),
               TextField(
                 controller: emailController,
                 keyboardType: TextInputType.emailAddress,
                 textInputAction: TextInputAction.next,
-                decoration: const InputDecoration(
-                  labelText: 'Email',
-                  prefixIcon: Icon(Icons.mail_outline),
+                decoration: InputDecoration(
+                  labelText: s.email,
+                  prefixIcon: const Icon(Icons.mail_outline),
                 ),
               ),
               const SizedBox(height: 16),
@@ -127,9 +138,9 @@ class _LoginScreenState extends State<LoginScreen> {
                 onSubmitted: (_) {
                   if (!loading) login();
                 },
-                decoration: const InputDecoration(
-                  labelText: 'Password',
-                  prefixIcon: Icon(Icons.lock_outline),
+                decoration: InputDecoration(
+                  labelText: s.password,
+                  prefixIcon: const Icon(Icons.lock_outline),
                 ),
               ),
               const SizedBox(height: 22),
@@ -144,7 +155,7 @@ class _LoginScreenState extends State<LoginScreen> {
                           color: Colors.white,
                         ),
                       )
-                    : const Text('Login'),
+                    : Text(s.loginButton),
               ),
               const SizedBox(height: 14),
               Center(
@@ -152,7 +163,7 @@ class _LoginScreenState extends State<LoginScreen> {
                   onPressed: () {
                     Navigator.pushNamed(context, '/register');
                   },
-                  child: const Text('Create account'),
+                  child: Text(s.createAccount),
                 ),
               ),
             ],

@@ -1,0 +1,276 @@
+{
+  "appTitle": "Retro Finder",
+  "login": "Войти",
+  "register": "Создать аккаунт",
+  "email": "Электронная почта",
+  "password": "Пароль",
+  "confirmPassword": "Повторите пароль",
+  "loginButton": "Войти",
+  "registerButton": "Создать аккаунт",
+  "forgotPassword": "Забыли пароль?",
+  "noAccount": "Еще нет аккаунта?",
+  "alreadyHaveAccount": "Уже есть аккаунт?",
+  "home": "Главная",
+  "cart": "Корзина",
+  "favorites": "Избранное",
+  "profile": "Профиль",
+  "alerts": "Отслеживание",
+  "orders": "Покупки",
+  "settings": "Настройки",
+  "logout": "Выйти",
+  "language": "Язык",
+  "kazakh": "Казахский",
+  "russian": "Русский",
+  "english": "Английский",
+  "search": "Поиск",
+  "filter": "Фильтр",
+  "sort": "Сортировка",
+  "price": "Цена",
+  "store": "Магазин",
+  "description": "Описание",
+  "reviews": "Отзывы",
+  "addToCart": "Добавить в корзину",
+  "addToFavorites": "Сохранить",
+  "removeFromCart": "Убрать из корзины",
+  "removeFromFavorites": "Убрать из избранного",
+  "checkout": "Оформить покупку",
+  "continueShipping": "Вернуться к покупкам",
+  "myOrders": "Мои покупки",
+  "orderDetails": "Детали покупки",
+  "trackOrder": "Посмотреть покупку",
+  "accountSettings": "Настройки аккаунта",
+  "changePassword": "Изменить пароль",
+  "deleteAccount": "Удалить аккаунт",
+  "about": "О приложении",
+  "contactUs": "Связаться с нами",
+  "privacyPolicy": "Политика конфиденциальности",
+  "termsOfService": "Условия использования",
+  "loading": "Загружаем...",
+  "error": "Что-то пошло не так",
+  "success": "Готово",
+  "warning": "Обратите внимание",
+  "noData": "Пока ничего нет",
+  "retry": "Попробовать еще раз",
+  "cancel": "Отмена",
+  "save": "Сохранить",
+  "delete": "Удалить",
+  "edit": "Изменить",
+  "back": "Назад",
+  "next": "Далее",
+  "previous": "Назад",
+  "submit": "Отправить",
+  "close": "Закрыть",
+  "preferences": "Предпочтения",
+  "welcomeBack": "Рады вас видеть",
+  "loginSubtitle": "Войдите, чтобы сохранять предложения, следить за ценами и возвращаться к лучшим находкам.",
+  "heroSubtitle": "Сравнивайте предложения на ретро-консоли с разных площадок без лишнего ручного поиска.",
+  "createAccount": "Создать аккаунт",
+  "joinTitle": "Создайте профиль Retro Finder",
+  "joinSubtitle": "Сохраняйте интересные варианты, сравнивайте цены и возвращайтесь к лучшим предложениям позже.",
+  "passwordMismatch": "Пароли отличаются. Проверьте их еще раз.",
+  "accountCreated": "Аккаунт готов. Теперь можно войти.",
+  "collectorDashboard": "Ваш поиск",
+  "homeHeroTitle": "Найдите нужную консоль по лучшей цене",
+  "bestDiscount": "Хороший вариант сейчас: {title}, на {percent}% дешевле прежней цены.",
+  "@bestDiscount": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "deals": "товаров",
+  "xp": "сохранено",
+  "streak": "следим",
+  "searchHint": "Введите консоль: PSP, PlayStation 2, GameCube...",
+  "all": "Все",
+  "recommended": "Сначала лучшие",
+  "lowestPrice": "Сначала дешевле",
+  "topRating": "Высокий рейтинг",
+  "fastDelivery": "Быстрая доставка",
+  "verified": "Надежные",
+  "verifiedOnly": "Показать только надежные магазины",
+  "levelTitle": "Сохраненные поиски и предложения",
+  "xpUntilBadge": "Держим полезные варианты рядом, пока вы сравниваете цены.",
+  "view": "Посмотреть",
+  "foundForYou": "Доступные предложения",
+  "activeListings": "Предложений: {count}",
+  "@activeListings": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noMatchingDeals": "Пока ничего подходящего",
+  "noMatchingDealsBody": "Попробуйте изменить запрос, выбрать другую категорию или отключить фильтр надежных магазинов.",
+  "resetFilters": "Показать все",
+  "priceDrops": "Следим за ценой",
+  "trackFinds": "История покупок",
+  "liveData": "Каталог обновлен",
+  "demoData": "Показываем сохраненные предложения: нет соединения",
+  "refresh": "Обновить",
+  "wasDiscount": "Раньше стоило ${price}, сейчас дешевле на {percent}%",
+  "@wasDiscount": {
+    "placeholders": {
+      "price": {
+        "type": "int"
+      },
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "delivery": "Доставка",
+  "condition": "Состояние",
+  "rating": "Рейтинг",
+  "days": "{count} дн.",
+  "@days": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "addedToCart": "Добавили в корзину",
+  "addedToFavorites": "Сохранили в избранное",
+  "quantity": "Количество: {count}",
+  "@quantity": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "total": "Итого: ${amount}",
+  "@total": {
+    "placeholders": {
+      "amount": {
+        "type": "int"
+      }
+    }
+  },
+  "yourCartEmpty": "В корзине пока пусто",
+  "emptyCartBody": "Добавьте понравившийся товар, и он появится здесь перед оформлением.",
+  "browseFinds": "Перейти к товарам",
+  "remove": "Убрать",
+  "orderPlaced": "Покупка оформлена. Мы сохранили ее в истории.",
+  "savedFinds": "Ваши сохраненные товары",
+  "favoritesBody": "Здесь удобно держать варианты, пока вы сравниваете цену и состояние.",
+  "noFavorites": "Вы пока ничего не сохранили.",
+  "removedFromFavorites": "Убрали из избранного",
+  "recentActivity": "История покупок",
+  "ordersBody": "Здесь появятся оформленные покупки и их состав.",
+  "noOrders": "Покупок еще нет. Добавьте товар в корзину и оформите заказ.",
+  "orderNumber": "Покупка №{id}",
+  "@orderNumber": {
+    "placeholders": {
+      "id": {
+        "type": "int"
+      }
+    }
+  },
+  "itemsCount": "Товаров: {count}",
+  "@itemsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "confirmed": "Оформлена",
+  "watchPrices": "Не пропустите хорошую цену",
+  "alertsBody": "Выберите товар и желаемую цену. Мы покажем, когда предложение станет выгоднее.",
+  "createAlert": "Добавить отслеживание",
+  "targetBelow": "Ждем цену до ${price}",
+  "@targetBelow": {
+    "placeholders": {
+      "price": {
+        "type": "int"
+      }
+    }
+  },
+  "targetPrice": "Цена, при которой стоит брать",
+  "selectProduct": "Какой товар отслеживать?",
+  "noAlerts": "Вы еще не отслеживаете цены.",
+  "dealReady": "Цена уже подходит",
+  "alertSaved": "Будем следить за ценой",
+  "retroCollector": "Покупатель ретро-консолей",
+  "signedIn": "Вы вошли как {email}",
+  "@signedIn": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "savedListings": "Сохраненные предложения",
+  "alertsSubtitle": "Напомним, когда цена станет лучше",
+  "ordersSubtitle": "Оформленные покупки и их состав",
+  "settingsSubtitle": "Язык, отслеживание цен и порядок предложений",
+  "priceDropAlerts": "Следить за снижением цен",
+  "priceDropAlertsBody": "Показывать раздел отслеживания и напоминать о выгодных ценах",
+  "verifiedFirst": "Сначала надежные продавцы",
+  "verifiedFirstBody": "Выше показывать товары из проверенных магазинов",
+  "collectorXp": "Показывать сводку поиска",
+  "collectorXpBody": "Показывать сохраненные поиски и отслеживаемые предложения на главной",
+  "categoryConsoles": "Консоли",
+  "categoryHandhelds": "Портативные консоли",
+  "categoryAccessories": "Аксессуары",
+  "categoryMiniSystems": "Мини-системы",
+  "conditionRefurbished": "Восстановленное",
+  "conditionUsed": "Б/у",
+  "conditionCollector": "Коллекционное",
+  "conditionNew": "Новое",
+  "tagBestDeal": "Хорошая цена",
+  "tagHdmiReady": "Готово к HDMI",
+  "tagPopular": "Часто смотрят",
+  "tagRareColor": "Редкий цвет",
+  "tagBatteryChecked": "Батарея проверена",
+  "tagCollectorPick": "Для коллекции",
+  "tagLowStock": "Осталось мало",
+  "tagNewShell": "Новый корпус",
+  "tagBacklit": "Есть подсветка",
+  "tagTested": "Проверено продавцом",
+  "tagFastShip": "Быстрая отправка",
+  "tagBoxIncluded": "Есть коробка",
+  "tagGiftReady": "Можно брать в подарок",
+  "tagWorkingConsole": "Похоже, комплект полный",
+  "tagShellOnly": "Только корпус или детали",
+  "tagDamaged": "Есть вопросы к состоянию",
+  "tagSuspicious": "Лучше уточнить детали",
+  "tagRiskLow": "Выглядит надежно",
+  "tagRiskMedium": "Проверьте перед покупкой",
+  "tagRiskHigh": "Высокий риск покупки",
+  "tagControllerIncluded": "Геймпад в комплекте",
+  "compareButton": "Сравнить предложения",
+  "cheapestOffer": "Лучшая цена",
+  "allMarketplaceOffers": "Все предложения",
+  "offersFoundFor": "{count} предложений по запросу {query}",
+  "@offersFoundFor": {
+    "placeholders": {
+      "query": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noMarketplaceOffers": "Пока не нашли подходящих предложений",
+  "noMarketplaceOffersBody": "Попробуйте другое название консоли: например PSP, PlayStation 2 или GameCube.",
+  "cheapest": "Лучшая цена",
+  "marketplace": "площадка",
+  "analyzedByMl": "Проверка объявления",
+  "mlConfidence": "оценка {percent}%",
+  "@mlConfidence": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  }
+}

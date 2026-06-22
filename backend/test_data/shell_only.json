@@ -1,0 +1,11 @@
+{
+  "title": "Nintendo Game Boy replacement shell",
+  "price": 25,
+  "store": "TestStore",
+  "image_url": "https://example.com/gameboy_housing_case.jpg",
+  "description": "Replacement housing only no console included no motherboard",
+  "reviews": [
+    "Good plastic case",
+    "Only shell as described"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "34153631598",
+    "project_id": "retro-finder-74b31",
+    "storage_bucket": "retro-finder-74b31.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:34153631598:android:a200074a755d85bf0abb7f",
+        "android_client_info": {
+          "package_name": "com.example.mobile_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBgv8en9y_M1luR7BOV2WZAobGTGdWK0_U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
